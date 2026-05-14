@@ -6,14 +6,14 @@
   font-style: normal;
 }
 
-/* .heading-name{
-    font-size: 1.5em;
+.heading-name{
+    font-size: 2em;
     color: white;
     position: absolute;
     top: 22%;
     left: 50%;
     transform: translate(-50%, -50%);
-} */
+}
 
 .hero{
     position: relative;
@@ -26,9 +26,9 @@
     object-fit: cover;
 }
 
-.image-display {
+/* .image-display {
     display: none;
-}
+} */
 
 .hero-text{
     color: black;
